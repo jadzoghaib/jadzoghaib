@@ -35,13 +35,13 @@ Also worth a look: ingest pulls just the panel's genes out of each ClinVar relea
 
 ### 2. Stride: a sponsorship marketplace priced on evidence
 
-[Code](https://github.com/jadzoghaib/stride)
+**[Live demo](https://stride-demo.onrender.com)** (sleeps when idle, the first click can take a minute) · [Code](https://github.com/jadzoghaib/stride)
 
 Sponsorship is priced on assertion. An athlete says they have reach, a brand takes the number on faith or pays an agency to guess, and nobody on either side of the table can decompose the price.
 
 **What it does differently.** Marketability is computed from connected platforms through a versioned formula set, and every score carries its inputs, its coverage and its confidence. A sponsor who disagrees with a score can open it and see precisely which posts produced it. The commercial claim follows from the technical one: a marketplace whose prices are explainable lets both sides negotiate against evidence instead of reputation.
 
-Athletes own their analytics, sponsors match campaign briefs against the athlete pool, clubs sell packages. First product draft, 35 tests, runs locally in two terminals with a self-seeding database.
+Athletes own their analytics, sponsors match campaign briefs against the athlete pool, clubs sell packages. First product draft, 400 API tests, runs locally in two terminals with a self-seeding database.
 
 `FastAPI` `React 18` `Supabase` `Python 3.11`
 
@@ -110,7 +110,7 @@ The documentation hub carries an interactive threat manual mapping 14 techniques
 | Project | What it does | Stack |
 |---|---|---|
 | [OilShield](https://github.com/jadzoghaib/oilshield) | Strategic stress-testing console for oil and gas portfolios: build a company from typed assets, shape a 36-month Brent scenario, watch break-evens, liquidity headroom and shut-in economics recompute. Revenues float with price while fixed costs keep running, and that asymmetry is the product | `Python` `Streamlit` `Plotly` |
-| [Hotel Overbooking Tool](https://jadzoghaib-hotel-booking-ai2-app-my01c0.streamlit.app/) · [code](https://github.com/jadzoghaib/Hotel_Booking_AI2) | Cancellation prediction turned into a decision tool: given a caller requesting a room at a full hotel, accept or reject, weighing predicted cancellation risk against the cost of walking a confirmed guest | `Python` `scikit-learn` `Streamlit` |
+| [Hotel Overbooking Tool](https://jadzoghaib-hotel-booking-ai2-app-my01c0.streamlit.app/) · [code](https://github.com/jadzoghaib/Hotel_Booking_AI2) | Cancellation prediction turned into a decision tool: given a caller requesting a room at a full hotel, accept or reject, based on the risk that the extra booking leaves a guest without a room | `Python` `scikit-learn` `Streamlit` |
 | [GroceryAI](https://github.com/jadzoghaib/Grocery-Shopping-Optimizer-PDAI26) | Nutrition and grocery app: meal planning, LLM shopping-list generation against real Mercadona supermarket data, a fridge-to-recipe engine, and a multi-agent basket debate | `FastAPI` `LangGraph` `Groq` |
 
 **HR, sports and media**
@@ -120,7 +120,13 @@ The documentation hub carries an interactive threat manual mapping 14 techniques
 | [TalentFlow](https://github.com/jadzoghaib/talentflow) | Hiring funnel on the TeamMatch engine: LLM profile extraction, cold-start match scoring, recruiter review gates that resume paused workflows, and weekly calibration | `Node 24` `n8n` `LLM` |
 | [My Match Olympics](https://ioc-nil-monetization-platform-dpm.vercel.app) · [code](https://github.com/jadzoghaib/IOC-NIL-Monetization-Platform_DPM) | Three-sided fan-economy concept for the Olympic Games: fans discover athletes by personality match, athletes run content and sponsorship offers from one studio, sponsors scout by sport, country and audience fit. Independent student project, not affiliated with the IOC | `React` `TypeScript` |
 | [Boardroom Simulator](https://github.com/jadzoghaib/Boardroom_Simulator_PDAI) | Eight-quarter startup simulation: quarterly events across six departments, LLM advisor chats, five fundraising stages, rival dynamics, and an ML success predictor scored at board reviews | `Python` `LLM` |
-| [Hamlet Data Viz](https://github.com/jadzoghaib/R_Hamlet_DataVizClub) | Word frequency, sentiment arcs and character networks across the play | `R` `ggplot2` `NLP` |
+| [Hamlet Data Viz](https://github.com/jadzoghaib/R_Hamlet_DataVizClub) | Who speaks with whom, sentiment over time and each character's distinctive words | `R` `ggplot2` `NLP` |
+
+**Education**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Enigma Lab](https://jadzoghaib.github.io/enigma-lab/) · [code](https://github.com/jadzoghaib/enigma-lab) | Learn how the Enigma I cipher machine worked: follow a letter through the wiring, predict the lamp, then break a message by searching all 17,576 rotor positions | `TypeScript` `React` |
 
 </details>
 
@@ -128,7 +134,7 @@ The documentation hub carries an interactive threat manual mapping 14 techniques
 
 ## How I build
 
-Most of these follow the same shape. Frame the decision first, get the data honest before modelling it, keep the uncertainty visible instead of collapsing it into a single score, and ship a running interface rather than a notebook. Where a pipeline makes a call that is hard to undo, a person approves it. Every one of these repos has a limitations section, and it is usually the section I would want read.
+Most of these follow the same shape. Frame the decision first, get the data honest before modelling it, keep the uncertainty visible instead of collapsing it into a single score, and ship a running interface rather than a notebook. Where a pipeline makes a call that is hard to undo, a person approves it. Several of these repos have a limitations section, and it is usually the section I would want read.
 
 **Tools I actually use:** Python, SQL, pandas, scikit-learn, DuckDB, TypeScript/React, FastAPI, n8n, Streamlit, AWS (SageMaker, ECS), Docker, R.
 
