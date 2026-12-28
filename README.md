@@ -41,7 +41,7 @@ Sponsorship is priced on assertion. An athlete says they have reach, a brand tak
 
 **What it does differently.** Marketability is computed from connected platforms through a versioned formula set, and every score carries its inputs, its coverage and its confidence. A sponsor who disagrees with a score can open it and see precisely which posts produced it. The commercial claim follows from the technical one: a marketplace whose prices are explainable lets both sides negotiate against evidence instead of reputation.
 
-Athletes own their analytics, sponsors match campaign briefs against the athlete pool, clubs sell packages. First product draft, 35 tests, runs locally in two terminals with a self-seeding database.
+Athletes own their analytics, sponsors match campaign briefs against the athlete pool, clubs sell packages. First product draft, 400 API tests, runs locally in two terminals with a self-seeding database.
 
 `FastAPI` `React 18` `Supabase` `Python 3.11`
 
